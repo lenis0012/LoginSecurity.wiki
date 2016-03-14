@@ -1,0 +1,14 @@
+# LoginSecurity 2.1
+Welcome to the LoginSecurity 2.1 wiki!  
+This wiki is currently under development, so don't expect it to be flawless.
+
+## Table of contents
+1. Installation
+2. Configuration
+3. Conversion  
+3.1 xAuth conversion  
+3.2 AuthMe Reloaded conversion  
+3.3 LoginSecurity 2.0.x conversion  
+3.4 MySQL conversion
+4. Commands
+5. Developer "API"
