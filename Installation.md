@@ -1,3 +1,8 @@
 Installing LoginSecurity is pretty straight forward.  
 LoginSecurity has stable builds on [[BukkitDev|http://dev.bukkit.org/bukkit-plugins/loginsecurity/]] and [[Spigot|https://www.spigotmc.org/resources/loginsecurity.19362/]]  
 We also have a [[build server|http://ci.lenis0012.com/job/LoginSecurity]] with development builds, but we recommend you to use stable builds.  
+
+### Installation
+Once you have downloaded the latest stable build for your platform, simply drag and drop it in to your "plugins" directory and restart your server  
+
+Thats it! you did it. You can now [[configure|https://github.com/lenis0012/LoginSecurity-2/wiki/Configuration]] the plugin.
