@@ -3,7 +3,7 @@ This wiki is currently under development, so don't expect it to be flawless.
 
 ### Table of contents
 1. [[Installation|https://github.com/lenis0012/LoginSecurity-2/wiki/Installation]]
-2. Configuration
+2. [[Configuration|https://github.com/lenis0012/LoginSecurity-2/wiki/Installation]]
 3. Conversion  
 3.1 xAuth conversion  
 3.2 AuthMe Reloaded conversion  
