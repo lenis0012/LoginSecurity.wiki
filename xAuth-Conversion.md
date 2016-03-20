@@ -11,9 +11,9 @@ In order to migrate from xAuth to LoginSecurity, you must have the following
 
 ### Conversion  
 Once you have confirmed all the requirements from above are correct, do te following  
-1. Copy the xAuth.h2.db file in `plugins/xAuth` to `plugins/LoginSecurity`
-2. Go to console and run command `/lac migrate xAuth`
-3. Wait for the process to be completed
-4. Delete xAuth.h2.db (you can keep a backup if you really want)
+1. Copy the xAuth.h2.db file in `plugins/xAuth` to `plugins/LoginSecurity`  
+2. Go to console and run command `/lac migrate xAuth`  
+3. Wait for the process to be completed  
+4. Delete xAuth.h2.db (you can keep a backup if you really want)  
 
 Thats pretty much it, if anything goes wrong report it in the issues section.
