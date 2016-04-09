@@ -1,0 +1,1 @@
+If you are currently using LoginSecurity v2.0.X, you're gonna want to read this page for instructions on upgrading.
