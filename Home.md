@@ -7,7 +7,7 @@ This wiki is currently under development, so don't expect it to be flawless.
 3. Conversion/Migration  
 3.1 [[xAuth conversion|https://github.com/lenis0012/LoginSecurity-2/wiki/xAuth-Conversion]]  
 3.2 AuthMe Reloaded conversion  
-3.3 LoginSecurity 2.0.x conversion  
+3.3 [[LoginSecurity 2.0.X conversion|https://github.com/lenis0012/LoginSecurity-2/wiki/LoginSecurity-2.0.X-Migration]]  
 3.4 MySQL/SQLite conversion
 4. Commands
 5. Developer "API"
