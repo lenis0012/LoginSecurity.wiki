@@ -21,5 +21,5 @@ Once you have checked whether or not you qualify, do the following.
 2. Enable whitelist and start server  
 3. Check your mysql settings from authme  
 4. Go to the console and type: `/lac dbimport authme mysql <host> <user> <password> <database>`  
-  4.1. Host needs the port at the end, ex. `localhost:3306`  
+4.1 Host needs the port at the end, ex. `localhost:3306`  
 5. Wait for the process to complete  
