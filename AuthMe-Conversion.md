@@ -10,16 +10,12 @@ In order to migrate from AuthMe to LoginSecurity, you need the following:
 ### Conversion
 Once you have checked whether or not you qualify, do the following.  
 **SQLite (default):**  
-1. Stop Server and delete `plugins/LoginSecurity/LoginSecurity.db`  
-2. Enable whitelist and start server  
-3. Copy the` authme.db` file in `plugins/xAuth` to `plugins/ LoginSecurity`  
-4. Go to the console and type: `/lac dbimport authme sqlite`  
-5. Wait for the process to complete  
-6. Delete authme.db file from `plugins/LoginSecurity`  
+1. Copy the` authme.db` file in `plugins/xAuth` to `plugins/ LoginSecurity`  
+2. Go to the console and type: `/lac dbimport authme sqlite`  
+3. Wait for the process to complete  
+4. Delete authme.db file from `plugins/LoginSecurity`  
 **MySQL:**  
-1. Stop Server and delete `plugins/LoginSecurity/LoginSecurity.db`  
-2. Enable whitelist and start server  
-3. Check your mysql settings from authme  
-4. Go to the console and type: `/lac dbimport authme mysql <host> <user> <password> <database>`  
-4.1 Host needs the port at the end, ex. `localhost:3306`  
-5. Wait for the process to complete  
+1. Check your mysql settings from authme  
+2. Go to the console and type: `/lac dbimport authme mysql <host> <user> <password> <database>`  
+2.1 Host needs the port at the end, ex. `localhost:3306`  
+3. Wait for the process to complete  
