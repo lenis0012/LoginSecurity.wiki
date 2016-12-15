@@ -11,3 +11,5 @@
 |---------------|-------------------|---------------------|---------------------------------|
 | /lac help     |                   | loginsecurity.admin | View command help               |
 | /lac dbimport | source [params]   | loginsecurity.admin | Import data from another plugin |
+| /lac rmpass   | player            | loginsecurity.admin | Reset a player's password       |
+| /lac update   |                   | loginsecurity.admin | Update the plugin               |
