@@ -1,4 +1,4 @@
-If you are currently using xAauth, and want to switch to LoginSecurity.  
+If you are currently using xAuth, and want to switch to LoginSecurity.  
 That's possible!  
 LoginSecurity supports xAuth migration, and its pretty easy to setup too.
 
