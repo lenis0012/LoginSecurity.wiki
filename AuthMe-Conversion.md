@@ -10,7 +10,7 @@ In order to migrate from AuthMe to LoginSecurity, you need the following:
 ### Conversion
 Once you have checked whether or not you qualify, do the following.  
 **SQLite (default):**  
-1. Copy the` authme.db` file in `plugins/xAuth` to `plugins/ LoginSecurity`  
+1. Copy the` authme.db` file in `plugins/authme` to `plugins/ LoginSecurity`  
 2. Go to the console and type: `/lac dbimport authme sqlite`  
 3. Wait for the process to complete  
 4. Delete authme.db file from `plugins/LoginSecurity`  
