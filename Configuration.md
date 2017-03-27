@@ -2,20 +2,25 @@ Once you have install LoginSecurity, you need to configure it.
 This page will tell you everything you need to know in order to configure LoginSecurity 2.1
 
 **register:**  
+
 *required:*
 If this option is enabled, players are required to register in order to be able to play.  
 This is very useful on offline-mode servers.
+
 *captcha:*
 If this option is enabled, users need to enter a captcha when they register.
 
 **login:**
+
 *max-tries*
 Max login times allows you to limit the amount of tries a player has to try and log in to an account.  
 Set to -1 to disable.
 
 **password:**
+
 *min-length:*
 Decides how many characters the password should at least have.
+
 *hashing:*
 Decides the hashing type of the database.
 
@@ -26,6 +31,7 @@ Maximal password length
 *blindness:*
 If this option is enabled, players will get the blindness potione effect when they join.  
 This effect will be removed once the player has logged in.
+
 *location:* 
 The location mode allows you to spawn the player in a different location when they log in.  
 Once the player is logged in, they will be teleported back to where they originally were.  
@@ -35,17 +41,22 @@ Once the player is logged in, they will be teleported back to where they origina
 
 **username:**
 These are the username settings.
+
 *filter-special-chars:*
 If this is enabled it blocks chars as spaces or hashtags in usernames.
+
 *min-length:*
 Minimal password length.
+
 *max-length:*
 Maximal password length.
 
 **updater:**
 Checking for updates on a specific channel.
+
 *enabled:*
 Whether this option is enabled or disabled.
+
 *channel:*
 What channel for updating it uses.
 
@@ -67,9 +78,12 @@ What language file is used. The list is in here:[Translations](https://github.co
 
 **command-shortcut:**
 Decides what shortcuts are used for /login and /register
+
 *enabled:*
 Whether this option is enabled.
+
 *login:*
 What command shortcut should be used for /login. Don't forget to add the SLASH infront of it!
+
 *register:*
 What command shortcut should be used for /register. Don't forget to add the SLASH infront of it!
