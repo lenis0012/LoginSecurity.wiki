@@ -1,11 +1,11 @@
-Once you have install LoginSecurity, you need to configure it.  
+Once you have installed LoginSecurity, you need to configure it.  
 This page will tell you everything you need to know in order to configure LoginSecurity 2.1
 
 **register:**  
 
 *required:*
 If this option is enabled, players are required to register in order to be able to play.  
-This is very useful on offline-mode servers.
+This is very useful on offline-mode servers (INFO: offline mode servers are cracked servers) .
 
 *captcha:*
 If this option is enabled, users need to enter a captcha when they register.
@@ -13,7 +13,7 @@ If this option is enabled, users need to enter a captcha when they register.
 **login:**
 
 *max-tries*
-Max login times allows you to limit the amount of tries a player has to try and log in to an account.  
+Max login tries allows you to limit the amount of tries a player has to try and log in to an account.  
 Set to -1 to disable.
 
 **password:**
@@ -74,13 +74,13 @@ Set to -1 to disable.
 How much seconds are between two login request messages.
 
 **language:**
-What language file is used. The list is in here:[Translations](https://github.com/lenis0012/Translations)
+What language file is used. The language list is in here:[Translations](https://github.com/lenis0012/Translations)
 
 **command-shortcut:**
-Decides what shortcuts are used for /login and /register
+Decides what shortcuts are used for /login and /register.
 
 *enabled:*
-Whether this option is enabled.
+Whether this option is enabled or disabled.
 
 *login:*
 What command shortcut should be used for /login. Don't forget to add the SLASH infront of it!
