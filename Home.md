@@ -11,4 +11,4 @@ This wiki is currently under development, so don't expect it to be flawless.
 3.4 MySQL/SQLite conversion
 4. [[Commands|https://github.com/lenis0012/LoginSecurity-2/wiki/Commands]]
 5. Developer "API"
-6. Multi-World Support.
+6. [Multi-World Support.](https://github.com/lenis0012/LoginSecurity-2/wiki/Multi-World-Support)
