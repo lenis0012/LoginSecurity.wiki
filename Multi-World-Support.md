@@ -2,7 +2,7 @@ I am not the developer of this plugin.  However, I have updated the source to fi
 
 You can download the updated version at the following link:
 
-http://www.mediafire.com/file/pdt7qlx0j8r02xx/LoginSecurity-Fixed-MultiWorld.zip
+http://www.mediafire.com/file/d5f10nd702ux30n/LoginSecurity-Fixed-MultiWorld.zip
 
 
 
