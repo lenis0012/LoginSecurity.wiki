@@ -29,7 +29,7 @@ Maximal password length
 
 **join:**
 *blindness:*
-If this option is enabled, players will get the blindness potione effect when they join.  
+If this option is enabled, players will get the blindness potion effect when they join.  
 This effect will be removed once the player has logged in.
 
 *location:* 
