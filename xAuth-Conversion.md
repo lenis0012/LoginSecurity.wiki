@@ -18,7 +18,7 @@ Once you have confirmed all the requirements from above are correct, do te follo
 4. Delete xAuth.h2.db (you can keep a backup if you really want)
 
 **MySQL:**  
-1.Get your mysql details (host, user, password, database)  
+1. Get your mysql details (host, user, password, database)  
 2. Go to console and run command `/lac dbimport xauth mysql <host> <user> <password> <database>`  
   2.1. The host must contain the port, ex. `localhost:3306`  
 3. Wait for the process to complete  
