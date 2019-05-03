@@ -14,6 +14,7 @@ Once you have checked whether or not you qualify, do the following.
 2. Go to the console and type: `/lac dbimport authme sqlite`  
 3. Wait for the process to complete  
 4. Delete authme.db file from `plugins/LoginSecurity`  
+
 **MySQL:**  
 1. Check your mysql settings from authme  
 2. Go to the console and type: `/lac dbimport authme mysql <host> <user> <password> <database>`  
