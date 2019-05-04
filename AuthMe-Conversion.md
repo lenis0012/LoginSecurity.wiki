@@ -1,4 +1,5 @@
-You're using AuthMe? Why? LoginSecurity is where it's at ;)  
+~~You're using AuthMe? Why? LoginSecurity is where it's at ;)~~
+
 You can migrate from AuthMe to LoginSecurity 2.1 pretty easily  
 
 ### Requirements
