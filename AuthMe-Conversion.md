@@ -2,8 +2,8 @@ You can migrate from AuthMe to LoginSecurity 2.1 pretty easily
 
 ### Requirements
 In order to migrate from AuthMe to LoginSecurity, you need the following:  
-* LoginSecurity 2.1 or higher  
-* AuthMe hashing: SHA256  
+* LoginSecurity 2.1
+* AuthMe hashing: SHA256 (this is the defualt option)  
 * If you converted from xAuth to AuthMe at any point in time, it won't work  
 
 ### Conversion
