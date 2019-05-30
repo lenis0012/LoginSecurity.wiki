@@ -27,12 +27,12 @@ Decides the hashing type of the database.
 **password-max-length:**
 Maximal password length
 
-**join:**
-*blindness:*
+**join:**  
+*blindness:*  
 If this option is enabled, players will get the blindness potion effect when they join.  
 This effect will be removed once the player has logged in.
 
-*location:* 
+*location:*  
 The location mode allows you to spawn the player in a different location when they log in.  
 Once the player is logged in, they will be teleported back to where they originally were.  
 * DEFAULT: Don't modify spawn location
