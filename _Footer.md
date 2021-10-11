@@ -1,1 +1,1 @@
-NE
+Test Server:- crmap.aternos.me
