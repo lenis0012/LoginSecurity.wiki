@@ -15,3 +15,7 @@ This wiki is currently under development, so don't expect it to be flawless.
 5. Developer "API"
 6. [Multi-World Support.](https://github.com/lenis0012/LoginSecurity-2/wiki/Multi-World-Support)
 7. JOIN THIS SERVER:- crmap.aternos.me
+
+
+Wiki on Devolopment!
+So dont expect to be flawless
