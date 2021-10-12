@@ -1,4 +1,5 @@
-### Welcome to the LoginSecurity 2.1 wiki!  
+### Welcome to the LoginSecurity 2.1 wiki! 
+### LOGIN SECURITY by lenis! 
 This wiki is currently under development, so don't expect it to be flawless.
 
 ### Table of contents
