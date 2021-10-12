@@ -1,9 +1,5 @@
-
-
-
-[​IMG]
-Wiki | Translate | Dev Builds | Source Code | Report Bugs​
 LoginSecurity is a simple, light, fast and secure user authentication management system first created in 2012. It's core focus is to be simple to setup up and use.
+
 ### Welcome to the LoginSecurity 2.1 wiki! 
 ### LOGIN SECURITY by lenis! 
 This wiki is currently under development, so don't expect it to be flawless.
