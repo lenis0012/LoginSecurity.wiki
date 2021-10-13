@@ -2,7 +2,6 @@ LoginSecurity is a simple, light, fast and secure user authentication management
 
 ### Welcome to the LoginSecurity 2.1 wiki! 
 ### LOGIN SECURITY by lenis! 
-This wiki is currently under development, so don't expect it to be flawless.
 
 ### Table of contents
 1. [[Installation|https://github.com/lenis0012/LoginSecurity-2/wiki/Installation]]
