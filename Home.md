@@ -1,7 +1,6 @@
-LoginSecurity is a simple, light, fast and secure user authentication management system first created in 2012. It's core focus is to be simple to setup up and use.
+LoginSecurity is a simple, light, fast and secure user authentication management system first created in 2012. Its core focus is to be simple to setup up and use.
 
 ### Welcome to the LoginSecurity 3.1 wiki! 
-### LOGIN SECURITY by lenis! 
 
 ### Table of contents
 1. [[Installation|https://github.com/lenis0012/LoginSecurity-2/wiki/Installation]]
@@ -14,7 +13,4 @@ LoginSecurity is a simple, light, fast and secure user authentication management
 5. Developer "API"
 6. [Multi-World Support.](https://github.com/lenis0012/LoginSecurity-2/wiki/Multi-World-Support)
 
-
-
-Wiki on Devolopment!
-So dont expect to be flawless
+This wiki is under development and is currently incomplete.
