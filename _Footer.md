@@ -1,1 +1,1 @@
-Test Server:- crmap.aternos.me
+Test Server:- crmap.aternos.
